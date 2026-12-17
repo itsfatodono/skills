@@ -19,9 +19,10 @@ The route an app takes from "it works" to "it's in the stores".
 1. **`legals`** writes the legal documents the app needs (privacy policy, terms of service, subscription terms, refund policy, account deletion page, and region-specific ones such as the Turkish distance sales contract), plus the company's own agreements (founders' / shareholders' agreement, IP assignment, contractor agreement), and works out which of them this app actually needs. It reads the facts from the code and asks only what the code can't show (company name, support address, refund rules), so the later it runs, the fewer questions it asks. Drafts, not legal advice. It's model-invoked: the user can just say "write the legal documents for my app".
 2. **`store-shots`** makes the App Store and Google Play screenshots from the app's real screens: framed in device mockups, captioned in every language, checked against each store's rules, plus Play's feature graphic. Every panel's claim must point at the code that makes it true. The user writes, with the agent, an adapter: the app's own capture program, on any platform, held to a contract by `store-shots adapter test`. Needs uv, Chrome (or Chromium, Edge) and whatever the adapter captures on: a simulator, an emulator, a browser. Model-invoked: "set up store screenshots for this app".
 
-## Naming
+## Naming & brand setup
 
 - **The app, company, product or a feature needs a name**, is still on a placeholder, or the user wants a shortlist judged → **`brand-naming`**. It writes a strategy brief first, generates hundreds of candidates across separate passes, engineers their sound, and screens them for trademark, language and domain problems down to 3-5 finalists shown in context. Screening is a pre-screen, not trademark clearance. It can run before launch or at a rebrand. Not for naming variables, functions or files. Model-invoked: "we need a name for this app".
+- **The project has a name/handle and needs social media and platform accounts claimed and set up** → **`brand-socials`**. It checks handle availability on `instantusername.com` (plus alternatives when taken), recommends platforms for the project archetype, pre-fills signup forms in a visible headed browser (`agent-browser`) in multi-tab batches while handing CAPTCHAs/OTPs/logins to the user, fills passwords completely outside LLM context via `scripts/vault.py` (1Password, Bitwarden, OS Keychain, off-repo local vault, or TTY-only pattern mode), and uploads project logos/banners and platform-sized bios. Keeps `social-accounts.md` free of secrets and personal emails. Needs Python 3 and `agent-browser`. Model-invoked: "check `@handle` on instantusername and open the right social accounts for this project".
 
 ## After launch
 
@@ -35,6 +36,7 @@ The route an app takes from "it works" to "it's in the stores".
 | `legals` | `fatodono-founderkit` |
 | `store-shots` | `fatodono-founderkit` |
 | `brand-naming` | `fatodono-founderkit` |
+| `brand-socials` | `fatodono-founderkit` |
 
 ## When the right skill is not installed
 

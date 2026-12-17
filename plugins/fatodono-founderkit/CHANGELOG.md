@@ -1,5 +1,11 @@
 # fatodono-founderkit
 
+## 0.7.0
+
+### Minor Changes
+
+- dcfec06: Add `brand-socials` to check handles on instantusername.com, open project social and org accounts in a headed browser with zero-context passwords, and populate logos, banners, and bios.
+
 ## 0.6.2
 
 ### Patch Changes

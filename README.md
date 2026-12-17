@@ -96,6 +96,17 @@ Names your app, company, product or feature, or judges the names you already hav
 - **Volume, not the first dozen.** Hundreds of candidates from separate passes, one of them naming a different product entirely, written to a file you keep.
 - **Honest screening.** Trademark, language and domain checks, each conflict marked verified or unverified. A pre-screen, not trademark clearance.
 
+#### [/brand-socials](plugins/fatodono-founderkit/skills/brand-socials)
+
+Checks your handle on `instantusername.com`, claims the right social and platform accounts in a visible headed browser, keeps passwords out of LLM context, and sets up avatars, banners, and bios from your project. [details](plugins/fatodono-founderkit/skills/brand-socials/README.md#how-passwords-stay-out-of-context)
+
+- **Simple to use.** Give it a handle and an email; it proposes platforms for your project archetype and checks alternatives when a handle is taken. [examples](plugins/fatodono-founderkit/skills/brand-socials/README.md#run-it)
+- **Zero-context passwords.** `scripts/vault.py` generates or derives passwords in memory, saves them to 1Password, Bitwarden, OS Keychain, or an off-repo `chmod 600` local vault, and fills browser inputs directly without ever printing a secret to context.
+- **Human-owned verification.** Pre-fills forms in labeled headed browser tabs so you can watch and clear CAPTCHAs, email OTPs, SMS checks, or personal logins in one pass.
+- **Assets and copy from your repo.** Finds your logo and banner folders, drafts platform-sized bios from your docs, and writes a clean `social-accounts.md` with no secrets or personal emails.
+
+Needs Python 3 and [agent-browser](https://github.com/vercel-labs/agent-browser).
+
 ### fatodono
 
 The router. Every kit installs it, and it covers all of them.
